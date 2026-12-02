@@ -54,7 +54,7 @@ services:
 
   keycloak-postgres:
     container_name: opendut-keycloak-postgres
-    image: "postgres:14.15"
+    image: "postgres:14.25"
     restart: unless-stopped
     healthcheck:
       <<: *common-healthcheck-params
